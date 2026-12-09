@@ -1,0 +1,12 @@
+{
+  "name": "pi-codex-usage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test test/*.test.ts" },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "pi": { "extensions": ["./pi-codex-usage.ts"] }
+}
